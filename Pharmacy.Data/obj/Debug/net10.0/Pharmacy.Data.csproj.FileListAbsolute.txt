@@ -1,0 +1,14 @@
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.csproj.AssemblyReference.cache
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.GeneratedMSBuildEditorConfig.editorconfig
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.AssemblyInfoInputs.cache
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.AssemblyInfo.cs
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.csproj.CoreCompileInputs.cache
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/bin/Debug/net10.0/Pharmacy.Data.deps.json
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/bin/Debug/net10.0/Pharmacy.Data.runtimeconfig.json
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/bin/Debug/net10.0/Pharmacy.Data.dll
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/bin/Debug/net10.0/Pharmacy.Data.pdb
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.dll
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/refint/Pharmacy.Data.dll
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.pdb
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/Pharmacy.Data.genruntimeconfig.cache
+/home/dlaiksii/RiderProjects/PharmacySolution/Pharmacy.Data/obj/Debug/net10.0/ref/Pharmacy.Data.dll
